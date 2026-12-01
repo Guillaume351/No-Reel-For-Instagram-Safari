@@ -58,6 +58,19 @@ To enable the extension:
 - **On macOS:** Open Safari → Settings (or Preferences) → Extensions and enable "No Reel For Instagram".
 - **On iPhone:** Open Settings → Safari → Extensions, enable "No Reel For Instagram", then allow access for `instagram.com`.
 
+## Guides
+
+- [How to block Instagram in Safari (or keep only what you need)](https://www.guillaumeclaverie.com/guides/block-instagram-safari)
+- [How to turn off Instagram Reels](https://www.guillaumeclaverie.com/guides/turn-off-instagram-reels)
+- [Instagram without Reels](https://www.guillaumeclaverie.com/instagram-without-reels)
+- [All guides](https://www.guillaumeclaverie.com/guides)
+
+## Instagram, YouTube and X without Reels or Shorts, outside Safari
+
+[BrowseKind](https://www.guillaumeclaverie.com/apps/browsekind) is a separate focused browser for **iPhone and Android**, free to download with an optional Plus subscription. It opens Instagram, YouTube and X without Reels, Shorts or endless feeds, while messages, search and subscriptions keep working. It is not included in No Reel or the bundle.
+
+[BrowseKind on the App Store](https://apps.apple.com/app/apple-store/id6796664167?pt=118619543&ct=noreel-github-202612&mt=8) · [BrowseKind on Google Play](https://play.google.com/store/apps/details?id=com.guillaumeclaverie.browsekind.android&utm_source=github&utm_campaign=noreel-readme)
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions for improvements or find any issues, please open an issue or submit a pull request.
